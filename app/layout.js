@@ -14,13 +14,15 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
-  title: 'Md. Khademul Islam Nahin | SQA Automation Engineer & Full-Stack Developer',
+  title: 'Md. Khademul Islam Nahin | Software Test Engineer & Full-Stack Developer',
   description:
-    'Portfolio of Md. Khademul Islam Nahin — Aspiring Jr. SQA Automation Engineer with hands-on experience in Playwright, Postman, Newman, and API testing. Fresh CSE graduate from United International University.',
+    'Portfolio of Md. Khademul Islam Nahin — Software Test Engineer Intern at Spectrum Software & Consulting (Pvt.) Ltd. (SSCL) with hands-on experience in Playwright, TypeScript, Postman, Newman, and API testing. CSE graduate from United International University.',
   keywords: [
+    'Software Test Engineer',
     'SQA Engineer',
     'QA Automation',
     'Playwright',
+    'TypeScript',
     'Postman',
     'API Testing',
     'Full Stack Developer',
@@ -33,16 +35,16 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    title: 'Md. Khademul Islam Nahin | SQA Automation Engineer',
+    title: 'Md. Khademul Islam Nahin | Software Test Engineer & Full-Stack Developer',
     description:
-      'Portfolio of Md. Khademul Islam Nahin — Aspiring Jr. SQA Automation Engineer & Full-Stack Developer.',
+      'Portfolio of Md. Khademul Islam Nahin — Software Test Engineer Intern at SSCL, SQA Automation Engineer & Full-Stack Developer.',
     siteName: 'Nahin Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Md. Khademul Islam Nahin | SQA Automation Engineer',
+    title: 'Md. Khademul Islam Nahin | Software Test Engineer & Full-Stack Developer',
     description:
-      'Portfolio of Md. Khademul Islam Nahin — Aspiring Jr. SQA Automation Engineer & Full-Stack Developer.',
+      'Portfolio of Md. Khademul Islam Nahin — Software Test Engineer Intern at SSCL, SQA Automation Engineer & Full-Stack Developer.',
   },
   robots: {
     index: true,
