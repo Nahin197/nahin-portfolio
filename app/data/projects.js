@@ -224,6 +224,24 @@ export const PROJECTS = [
   /* ── Web Development ── */
   {
     category: 'web',
+    icon: '🌙',
+    title: 'Noor — Personal Dua Library, Digital Tasbih & Prayer Times',
+    period: 'Dec 2026',
+    badge: 'Full-Stack · PWA',
+    preview: '/noor-preview.jpg',
+    desc: [
+      'Peaceful, bilingual (বাংলা / English) full-stack Islamic web app with a personal Dua Library (Arabic RTL with Harakat, Bangla pronunciation/meaning, English translation, tags, notes) plus 7 one-click Starter Packs.',
+      'Studio Quranic Arabic audio recitation (Alafasy, Al-Husary, Abdul Basit) with offline caching and TTS fallback, Morning/Evening/After-Salah Adhkar checklists with streaks, and shareable high-res PNG cards.',
+      'Installable PWA with Service Worker offline sanctuary, queued Adhkar/Tasbih sync, and interactive Digital Tasbih counter with progress ring, custom presets, undo, and daily/weekly stats.',
+      'Live Daily Prayer Times via AlAdhan API with 1-second countdown, Hijri date, Qibla compass, monthly calendar, and background Web Push (VAPID) notifications with open-tab fallback.',
+      'Built with Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Neon PostgreSQL + Drizzle ORM, HTTP-only JWT auth (jose + bcryptjs), Zod validation, JSON backup export/import, and 19 passing Vitest unit tests.',
+    ],
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Drizzle ORM', 'JWT', 'Zod', 'Vitest', 'PWA', 'Vercel'],
+    github: 'https://github.com/Nahin197/noor',
+    live: 'https://noor197.vercel.app/',
+  },
+  {
+    category: 'web',
     icon: '📊',
     title: 'SpendTrack — Personal Spend Tracker & Daily Spending Analytics',
     period: 'Dec 2026',

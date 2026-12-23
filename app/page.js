@@ -253,6 +253,10 @@ const TECH_ICONS = {
   'Prisma':            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.807 18.285L13.553.756a1.324 1.324 0 00-1.129-.754 1.31 1.31 0 00-1.206.626l-9.1 14.807a1.312 1.312 0 00.015 1.364l4.361 7.062a1.318 1.318 0 001.329.6l12.95-2.214a1.312 1.312 0 001.034-1.962zm-2.318.996l-11.573 1.978-3.738-6.051 7.587-12.33z"/></svg>,
   'Recharts':          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><polyline points="2 20 22 20"/></svg>,
   'Vercel':            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 22.525H0l12-21.05 12 21.05z"/></svg>,
+  'Drizzle ORM':       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round"><line x1="7" y1="8" x2="4" y2="15"/><line x1="12" y1="6" x2="9" y2="14"/><line x1="17" y1="8" x2="14" y2="16"/><line x1="21" y1="10" x2="19" y2="15"/></svg>,
+  'Vitest':            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polygon points="12 2 22 7 12 22 2 7 12 2"/><polyline points="7 10 12 15 17 8"/></svg>,
+  'Zod':               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>,
+  'PWA':               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/><path d="M9 9a3 3 0 016 0"/></svg>,
   'Express.js':        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 18.588a1.529 1.529 0 01-1.895-.72l-3.45-4.771-.5-.667-4.003 5.444a1.466 1.466 0 01-1.802.708l5.158-6.92-4.798-6.251a1.595 1.595 0 011.9.666l3.576 4.83 3.596-4.81a1.435 1.435 0 011.788-.668L21.708 7.9l-2.522 3.283a.666.666 0 000 .994l4.804 6.412zm-13.396-10.4l-1.058 1.56-3.924-5.267a1.397 1.397 0 00-1.76-.6l4.86 6.5-5.179 7.013c.609.108 1.245-.219 1.6-.76l3.397-4.573 3.364 4.54a1.544 1.544 0 001.84.68L6.604 8.188l3.3-4.586a1.398 1.398 0 00-1.3-.402z"/></svg>,
   'Express':           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 18.588a1.529 1.529 0 01-1.895-.72l-3.45-4.771-.5-.667-4.003 5.444a1.466 1.466 0 01-1.802.708l5.158-6.92-4.798-6.251a1.595 1.595 0 011.9.666l3.576 4.83 3.596-4.81a1.435 1.435 0 011.788-.668L21.708 7.9l-2.522 3.283a.666.666 0 000 .994l4.804 6.412zm-13.396-10.4l-1.058 1.56-3.924-5.267a1.397 1.397 0 00-1.76-.6l4.86 6.5-5.179 7.013c.609.108 1.245-.219 1.6-.76l3.397-4.573 3.364 4.54a1.544 1.544 0 001.84.68L6.604 8.188l3.3-4.586a1.398 1.398 0 00-1.3-.402z"/></svg>,
   'REST API Testing':  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>,
@@ -370,6 +374,10 @@ const TECH_COLORS = {
   'Prisma':            '#5a67d8',
   'Recharts':          '#ff7300',
   'Vercel':            '#ffffff',
+  'Drizzle ORM':       '#c5f74f',
+  'Vitest':            '#729b1b',
+  'Zod':               '#3068b7',
+  'PWA':               '#5a0fc8',
 };
 
 /* Reusable TechTag component with optional icon lookup */
