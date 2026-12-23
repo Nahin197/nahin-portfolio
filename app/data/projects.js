@@ -224,6 +224,24 @@ export const PROJECTS = [
   /* ── Web Development ── */
   {
     category: 'web',
+    icon: '📊',
+    title: 'SpendTrack — Personal Spend Tracker & Daily Spending Analytics',
+    period: 'Dec 2026',
+    badge: 'Full-Stack (Next.js)',
+    preview: '/spendtrack-preview.jpg',
+    desc: [
+      'Laser-focused daily spend tracker with day-by-day logging (Today, Yesterday, and history), automatic daily totals, average burn rate, and 9 default + custom categories with icons and color palettes.',
+      'Flexible optional category allocations: set budgets anytime or leave categories uncapped to track spending freely without red alerts or friction.',
+      'Interactive Recharts analytics: Total Spend graph (Daily vs. Cumulative with 7D/14D/month filters), dedicated per-category graphs with 7-day mini sparklines, Donut distribution, and cross-category comparison charts.',
+      'Multi-currency ready (৳ BDT, $ USD, € EUR, £ GBP, and 30+ currencies) with Dark/Light mode, monthly reports, and CSV data export.',
+      'Full-stack architecture built with Next.js 16 App Router, Neon Cloud PostgreSQL, Prisma ORM 6.19, and secure JWT HTTP-only cookie authentication via jose and bcryptjs.',
+    ],
+    tags: ['Next.js', 'React', 'Tailwind CSS', 'Recharts', 'PostgreSQL', 'Prisma', 'JWT', 'Vercel'],
+    github: 'https://github.com/Nahin197/spendTrack',
+    live: 'https://spendtrack197.vercel.app/',
+  },
+  {
+    category: 'web',
     icon: '💰',
     title: 'SpendWise — Personal Expense & Finance Tracker',
     period: 'Nov 2026',
